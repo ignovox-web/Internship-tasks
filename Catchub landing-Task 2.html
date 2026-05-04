@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catchub Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: #ffffff;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-attachment: scroll;
+    background-size: 100% auto;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center; 
+            padding-top: 40px ;
+            flex-direction: column; 
+        }
+
+        /* Standard layout for desktop */
+        @media (min-width: 768px) {
+            .section { flex-direction: row; }
+            .section.reverse { flex-direction: row-reverse; }
+        }
+
+        .text {
+            width: 50%;
+            padding: 20px;
+        }
+
+        .text h2 {
+            letter-spacing: 3px;
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .text p {
+            color: #777;
+            line-height: 1.6;
+            font-size: 17px;
+        }
+
+        
+        .buttons {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .buttons img {
+            height: 60px; 
+            width: auto;
+            cursor: pointer;
+        }
+
+        .image-container {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.08));
+        }
+
+        
+        .footer {
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .footer p {
+            color: #777;
+            margin: 15px 0;
+        }
+
+        .contact-link {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="section">
+        <div class="text">
+            <img src="logo.png" alt="logo" style="height: 80px; margin-bottom: 20px;">
+            <h2>WATCH. COMMUNICATE. CREATE.</h2>
+            <p>Everything you need to socialise</p>
+
+            <div class="buttons">
+                <img src="app_store.png" alt="App Store">
+                <img src="play_store.png" alt="Play Store">
+            </div>
+        </div>
+
+        <div class="image-container">
+             <img src="top_screens.png" alt="Main Screens">
+        </div>
+    </div>
+
+    <div class="section reverse">
+        <div class="text">
+            <h2>CHANNELS</h2>
+            <p>
+                Enjoy the videos and music you love.<br>
+                Create your own business <br>or entertainment channel.
+            </p>
+        </div>
+
+        <div class="image-container">
+             <img src="sec_screens.png" alt="Channels">
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="text">
+            <h2>MESSAGES</h2>
+            <p>
+                Communicate seamlessly.<br>
+                Create your own professional<br> or social group chat.
+            </p>
+        </div>
+
+        <div class="image-container">
+             <img src="thhh_screens.png" alt="Messages">
+        </div>
+    </div>
+
+    <div class="section reverse">
+        <div class="text">
+            <Div>
+                <img src="vectors.png" alt="vec" style="height: 80px">
+            </Div>
+            <h2>IN FUTURE</h2>
+            <p>
+                Communicate seamlessly.<br>
+                Create your own professional <br>or social group chat.
+            </p>
+        </div>
+
+        <div class="image-container">
+             <img src="for_screens.png" alt="Future">
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>For download click here:</p>
+
+        <div class="buttons">
+            <img src="app_store.png" alt="App Store">
+            <img src="play_store.png" alt="Play Store">
+        </div>
+
+        <p>Any questions? Feel free to <a href="#" class="contact-link">CONTACT US</a></p>
+        
+        <div style="margin-top: 30px;">
+            <img src="peratude.png" alt="Icon" style="height: 80px; opacity: 0.7;">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
